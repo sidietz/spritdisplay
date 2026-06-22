@@ -1,0 +1,3 @@
+[submodule "spritdisplay-backend"]
+	path = spritdisplay-backend
+	url = git@github.com:sidietz/spritdisplay-backend.git
